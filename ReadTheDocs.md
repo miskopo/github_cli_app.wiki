@@ -1,1 +1,0 @@
-[Documentation on ReadTheDocs](https://github-cli-app.readthedocs.io/en/latest/)
